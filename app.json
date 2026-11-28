@@ -7,7 +7,7 @@
       },
       "package": "com.beatrackfaminc.motivation",
       "permissions": [],
-      "versionCode": 36,
+      "versionCode": 40,
       "blockedPermissions": [
         "com.google.android.gms.permission.AD_ID"
       ]
@@ -19,7 +19,7 @@
     },
     "icon": "./assets/icon.png",
     "ios": {
-      "buildNumber": "36",
+      "buildNumber": "40",
       "bundleIdentifier": "com.beatrackfaminc.motivation",
       "deploymentTarget": "16.4",
       "icon": "./assets/icon.png",
@@ -129,7 +129,7 @@
     ],
     "slug": "hustle-heart",
     "userInterfaceStyle": "dark",
-    "version": "3.0",
+    "version": "4.0",
     "web": {
       "bundler": "metro",
       "favicon": "./assets/favicon.png"
