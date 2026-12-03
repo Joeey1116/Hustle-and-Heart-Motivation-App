@@ -768,6 +768,19 @@ jobs:
             MARKETING_VERSION="$APP_VERSION" \
             CURRENT_PROJECT_VERSION="$APP_BUILD"
 
+      - name: Verify the archive carries app.json's version
+        # Guard (Dec 3, 2026): Motivation's macOS Info.plist used to
+        # hardcode 1.0 / 1, so every Mac build shipped as 1.0 (1) and
+        # the ASC upload 409'd against the Nov 28 build. The plist now
+        # references $(MARKETING_VERSION) / $(CURRENT_PROJECT_VERSION);
+        # this step fails the run loudly if the stamp ever regresses.
+        run: |
+          PLIST="$GITHUB_WORKSPACE/build/Motivation-macOS.xcarchive/Products/Applications/above-all.app/Contents/Info.plist"
+          V="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$PLIST")"
+          B="$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$PLIST")"
+          echo "Archive stamped: $V ($B); expected $APP_VERSION ($APP_BUILD)"
+          [ "$V" = "$APP_VERSION" ] && [ "$B" = "$APP_BUILD" ] || { echo "::error::Archive version mismatch — expected $APP_VERSION ($APP_BUILD), got $V ($B)"; exit 1; }
+
       - name: Export the .pkg
         # MAC APP STORE export: method=app-store-connect is the current
         # name of the App Store method — this app ships through App

@@ -288,8 +288,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				MARKETING_VERSION = 3.0;
-				CURRENT_PROJECT_VERSION = 36;
+				MARKETING_VERSION = 4.0.0;
+				CURRENT_PROJECT_VERSION = 4000;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = "above-all-iOS/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -311,8 +311,8 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				MARKETING_VERSION = 3.0;
-				CURRENT_PROJECT_VERSION = 36;
+				MARKETING_VERSION = 4.0.0;
+				CURRENT_PROJECT_VERSION = 4000;
 				INFOPLIST_FILE = "above-all-iOS/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				OTHER_LDFLAGS = (
@@ -333,8 +333,8 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = "above-all-macOS/above-all.entitlements";
-				MARKETING_VERSION = 3.0;
-				CURRENT_PROJECT_VERSION = 36;
+				MARKETING_VERSION = 4.0.0;
+				CURRENT_PROJECT_VERSION = 4000;
 				DEAD_CODE_STRIPPING = NO;
 				INFOPLIST_FILE = "above-all-macos/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -360,8 +360,8 @@
 				CODE_SIGN_ENTITLEMENTS = "above-all-macOS/above-all.entitlements";
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = 4ZLR77R534;
-				MARKETING_VERSION = 3.0;
-				CURRENT_PROJECT_VERSION = 36;
+				MARKETING_VERSION = 4.0.0;
+				CURRENT_PROJECT_VERSION = 4000;
 				INFOPLIST_FILE = "above-all-macos/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
