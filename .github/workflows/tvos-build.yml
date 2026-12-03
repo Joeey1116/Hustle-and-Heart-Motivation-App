@@ -225,6 +225,14 @@ jobs:
           ASC_API_KEY_ID: ${{ secrets.ASC_API_KEY_ID }}
           ASC_API_ISSUER_ID: ${{ secrets.ASC_API_ISSUER_ID }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          # EXPO_TV=1 must be set HERE too (Dec 3, 2026): the archive's
+          # Metro bundle phase inherits this step's env, and
+          # metro.config.js keys its tvOS module stubs on EXPO_TV —
+          # the bundle script reports platform 'ios' even for tvOS
+          # builds, so this env is the only signal that makes the
+          # stubs (expo-notifications et al.) apply. Without it the TV
+          # app bundles the real phone-only JS and dies at launch.
+          EXPO_TV: '1'
         run: |
           xcodebuild archive \
             -workspace ios/HustleHeartMotivation.xcworkspace \
