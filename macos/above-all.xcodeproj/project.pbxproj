@@ -8,14 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		5142014D2437B4B30078DB4F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5142014C2437B4B30078DB4F /* AppDelegate.swift */; };
+		7C4D91A42B3E4F5588A1C004 /* BeaTrackFamMacReactNativeFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 7C4D91A22B3E4F5588A1C002 /* BeaTrackFamMacReactNativeFactory.m */; };
 		514201522437B4B40078DB4F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 514201512437B4B40078DB4F /* Assets.xcassets */; };
 
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		13B07F961A680F5B00A75B9A /* above-all.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = above-all.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		514201492437B4B30078DB4F /* above-all.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = above-all.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		514201492437B4B30078DB4F /* Hustle & Heart Motivation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Hustle & Heart Motivation.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		5142014C2437B4B30078DB4F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7C4D91A12B3E4F5588A1C001 /* BeaTrackFamMacReactNativeFactory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BeaTrackFamMacReactNativeFactory.h; sourceTree = "<group>"; };
+		7C4D91A22B3E4F5588A1C002 /* BeaTrackFamMacReactNativeFactory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BeaTrackFamMacReactNativeFactory.m; sourceTree = "<group>"; };
+		7C4D91A32B3E4F5588A1C003 /* above-all-macOS-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "above-all-macOS-Bridging-Header.h"; sourceTree = "<group>"; };
 		514201512437B4B40078DB4F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 
 		514201562437B4B40078DB4F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -53,6 +57,9 @@
 			isa = PBXGroup;
 			children = (
 				5142014C2437B4B30078DB4F /* AppDelegate.swift */,
+				7C4D91A12B3E4F5588A1C001 /* BeaTrackFamMacReactNativeFactory.h */,
+				7C4D91A22B3E4F5588A1C002 /* BeaTrackFamMacReactNativeFactory.m */,
+				7C4D91A32B3E4F5588A1C003 /* above-all-macOS-Bridging-Header.h */,
 
 				514201512437B4B40078DB4F /* Assets.xcassets */,
 				514201562437B4B40078DB4F /* Info.plist */,
@@ -85,7 +92,7 @@
 			isa = PBXGroup;
 			children = (
 				13B07F961A680F5B00A75B9A /* above-all.app */,
-				514201492437B4B30078DB4F /* above-all.app */,
+				514201492437B4B30078DB4F /* Hustle & Heart Motivation.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -127,8 +134,8 @@
 			dependencies = (
 			);
 			name = "above-all-macOS";
-			productName = above-all;
-			productReference = 514201492437B4B30078DB4F /* above-all.app */;
+			productName = "Hustle & Heart Motivation";
+			productReference = 514201492437B4B30078DB4F /* Hustle & Heart Motivation.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -277,6 +284,7 @@
 			files = (
 
 				5142014D2437B4B30078DB4F /* AppDelegate.swift in Sources */,
+				7C4D91A42B3E4F5588A1C004 /* BeaTrackFamMacReactNativeFactory.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -345,8 +353,9 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.beatrackfaminc.motivation;
-				PRODUCT_NAME = above-all;
+				PRODUCT_NAME = "Hustle & Heart Motivation";
 				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "above-all-macOS/above-all-macOS-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 			};
@@ -371,9 +380,10 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.beatrackfaminc.motivation;
-				PRODUCT_NAME = above-all;
+				PRODUCT_NAME = "Hustle & Heart Motivation";
 				PROVISIONING_PROFILE_SPECIFIER = "Hustle And Heart Motivation";
 				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "above-all-macOS/above-all-macOS-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
