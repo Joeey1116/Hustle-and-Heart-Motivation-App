@@ -775,7 +775,9 @@ jobs:
         # references $(MARKETING_VERSION) / $(CURRENT_PROJECT_VERSION);
         # this step fails the run loudly if the stamp ever regresses.
         run: |
-          PLIST="$GITHUB_WORKSPACE/build/Motivation-macOS.xcarchive/Products/Applications/above-all.app/Contents/Info.plist"
+          # Product renamed Dec 7, 2026 (Apple 2.3.8): the archived app is
+          # now "Hustle & Heart Motivation.app", not above-all.app.
+          PLIST="$GITHUB_WORKSPACE/build/Motivation-macOS.xcarchive/Products/Applications/Hustle & Heart Motivation.app/Contents/Info.plist"
           V="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$PLIST")"
           B="$(/usr/libexec/PlistBuddy -c 'Print CFBundleVersion' "$PLIST")"
           echo "Archive stamped: $V ($B); expected $APP_VERSION ($APP_BUILD)"
